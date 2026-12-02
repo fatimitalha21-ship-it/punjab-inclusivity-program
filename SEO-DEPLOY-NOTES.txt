@@ -1,0 +1,19 @@
+PUNJAB INCLUSIVITY PROGRAM — SEO UPDATE
+Updated: 22 November 2026
+
+Implemented:
+- Homepage title shortened to: Pakistan's Largest Initiative Working for Special Students.
+- Shortened meta descriptions and added page-specific titles/descriptions.
+- Updated keywords, robots, Open Graph and Twitter metadata.
+- Standardized canonical, Open Graph and JSON-LD URLs to the non-www HTTPS host.
+- Rebuilt sitemap.xml and added robots.txt with sitemap declaration.
+- Updated AbleWork SEO around: Pakistan's first freelancing platform for special students.
+- Replaced community-partners.jpg with the newly supplied 1536x864 HD image.
+- Updated event date from 21 Nov 2026 to 27 Nov 2026 on events and stalls pages.
+
+Important:
+- Search ranking cannot be guaranteed by metadata or a ZIP file.
+- The report's external-factor/backlink score requires genuine third-party links and mentions;
+  this cannot be manufactured inside website files.
+- After deployment, submit /sitemap.xml in Google Search Console and request indexing.
+- The report checked the non-www URL; keep hosting redirects and canonical URLs consistent.

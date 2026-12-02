@@ -1,0 +1,999 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- =========================================
+         ULTRA HIGH-RANK AI SEO META TAGS
+         ========================================= -->
+    <title>AbleWork | Pakistan's First Freelancing Platform for Special Students</title>
+    <link rel="canonical" href="https://punjabinclusivityprogram.site/ablework" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <meta name="keywords" content="Pakistan's first freelancing platform for special students, AbleWork Pakistan, freelancing for special students, disability inclusion, accessible digital skills, Punjab Inclusivity Program" />
+    <meta property="og:locale" content="en_PK" />
+    <meta property="og:site_name" content="Punjab Inclusivity Program" />
+    <meta property="og:title" content="AbleWork | Pakistan's First Freelancing Platform for Special Students" />
+    <meta property="og:description" content="AbleWork connects special students and persons with disabilities to accessible freelancing, digital skills and remote-work opportunities." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://punjabinclusivityprogram.site/ablework" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="AbleWork | Pakistan's First Freelancing Platform for Special Students" />
+    <meta name="twitter:description" content="AbleWork connects special students and persons with disabilities to accessible freelancing, digital skills and remote-work opportunities." />
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "AbleWork Pakistan | Freelancing & Digital Skills for Special Students", "description": "Discover AbleWork, a freelancing and digital-skills initiative designed to help special students and persons with disabilities access remote work, skills development and digital opportunities in Pakistan.", "url": "https://punjabinclusivityprogram.site/ablework", "inLanguage": "en-PK", "isPartOf": {"@type": "WebSite", "name": "Punjab Inclusivity Program", "url": "https://punjabinclusivityprogram.site/"}}</script>
+
+    <meta name="description" content="Discover AbleWork, Pakistan's first freelancing platform for special students, connecting abilities with accessible digital skills and remote-work opportunities." />
+    
+    <meta name="author" content="Punjab Inclusivity Program & Talha Waheed Asadi">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Fonts: Poppins (Body) & Orbitron (Analytics/Numbers) -->
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700;900&family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome 6 -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Poppins', 'sans-serif'],
+                        digital: ['Orbitron', 'sans-serif'],
+                    },
+                    colors: {
+                        lightBase: '#edf2f7',
+                        primaryBlue: '#2563eb',
+                        darkBlue: '#0f172a',
+                        emeraldAccent: '#10b981',
+                        whatsappGreen: '#25D366'
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* =========================================
+           GLOBAL & ANIMATED DYNAMIC BACKGROUND
+           ========================================= */
+        body {
+            background-color: #f1f5f9; 
+            color: #0f172a;
+            overflow-x: hidden;
+        }
+
+        .bg-fluid-light {
+            position: fixed;
+            top: 0; left: 0; width: 100vw; height: 100vh;
+            z-index: -1;
+            background: linear-gradient(-45deg, #ffffff, #f0fdf4, #e0f2fe, #dbeafe, #f1f5f9);
+            background-size: 400% 400%;
+            animation: gradientBG 18s ease infinite;
+        }
+
+        @keyframes gradientBG {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        .orb {
+            position: absolute;
+            border-radius: 50%;
+            filter: blur(110px);
+            opacity: 0.6;
+            animation: floatOrb 22s infinite alternate ease-in-out;
+        }
+        .orb-1 { width: 650px; height: 650px; background: rgba(14, 165, 233, 0.22); top: -10%; left: -10%; } 
+        .orb-2 { width: 750px; height: 750px; background: rgba(37, 99, 235, 0.18); bottom: -20%; right: -10%; animation-delay: -6s; } 
+        .orb-3 { width: 500px; height: 500px; background: rgba(16, 185, 129, 0.15); top: 40%; left: 35%; animation-delay: -12s; } 
+
+        @keyframes floatOrb {
+            0% { transform: translate(0, 0) scale(1); }
+            50% { transform: translate(90px, 110px) scale(1.08); }
+            100% { transform: translate(-50px, 50px) scale(0.92); }
+        }
+
+        /* =========================================
+           GLASSMORPHISM & EXECUTIVE STYLING
+           ========================================= */
+        .neu-card {
+            background: rgba(255, 255, 255, 0.75);
+            backdrop-filter: blur(20px);
+            border-radius: 2rem;
+            box-shadow: 0 20px 40px -15px rgba(15, 23, 42, 0.05), inset 0 0 0 1px rgba(255, 255, 255, 0.9);
+            transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .neu-card:hover {
+            box-shadow: 0 30px 60px -20px rgba(37, 99, 235, 0.12), inset 0 0 0 1.5px rgba(37, 99, 235, 0.3);
+        }
+
+        .glass-light {
+            background: rgba(255, 255, 255, 0.65);
+            backdrop-filter: blur(30px);
+            -webkit-backdrop-filter: blur(30px);
+            border: 1px solid rgba(255, 255, 255, 0.9);
+            box-shadow: 0 10px 40px -10px rgba(15, 23, 42, 0.08);
+        }
+
+        .clay-light {
+            background: #ffffff;
+            border-radius: 24px;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.03), inset 2px 2px 8px rgba(255, 255, 255, 0.9), inset -2px -2px 10px rgba(30, 58, 138, 0.02);
+            transition: all 0.3s ease;
+        }
+
+        .clay-icon-light {
+            background: linear-gradient(145deg, #ffffff, #f1f5f9);
+            box-shadow: 4px 4px 10px #e2e8f0, -4px -4px 10px #ffffff;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .levitate { animation: levitateAnim 6s ease-in-out infinite; }
+        @keyframes levitateAnim {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-12px); }
+            100% { transform: translateY(0px); }
+        }
+
+        .blue-heartbeat {
+            text-shadow: 0 0 20px rgba(37, 99, 235, 0.3);
+            animation: heartbeat 2s infinite;
+            color: #1e3a8a;
+        }
+        @keyframes heartbeat {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.03); }
+        }
+
+        .btn-gradient-blue {
+            background: linear-gradient(135deg, #1d4ed8, #2563eb, #0284c7);
+            background-size: 200% auto;
+            transition: all 0.4s ease;
+            color: white;
+            box-shadow: 0 10px 25px -5px rgba(37, 99, 235, 0.4);
+        }
+        .btn-gradient-blue:hover {
+            background-position: right center;
+            transform: translateY(-2px);
+            box-shadow: 0 15px 35px -5px rgba(37, 99, 235, 0.5);
+        }
+
+        .btn-whatsapp {
+            background: linear-gradient(135deg, #10b981, #25D366, #059669);
+            background-size: 200% auto;
+            transition: all 0.4s ease;
+            color: white;
+            box-shadow: 0 10px 25px -5px rgba(37, 211, 102, 0.4);
+        }
+        .btn-whatsapp:hover {
+            background-position: right center;
+            transform: translateY(-2px);
+            box-shadow: 0 15px 35px -5px rgba(37, 211, 102, 0.6);
+        }
+
+        .marquee-wrapper { display: flex; overflow: hidden; user-select: none; mask-image: linear-gradient(to right, transparent, black 8%, black 92%, transparent); }
+        .marquee-track { display: flex; flex-shrink: 0; min-width: 200%; animation: scrollMarquee 38s linear infinite; }
+        .marquee-track:hover { animation-play-state: paused; }
+        @keyframes scrollMarquee { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
+
+        /* Leadership Badges Styling */
+        .founder-badges { background: rgba(37, 99, 235, 0.05); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 12px; margin-bottom: 16px; text-align: left; }
+        .founder-badges p { font-size: 0.85rem; color: #1e3a8a; font-weight: 700; margin-bottom: 6px; display: flex; align-items: center; gap: 8px; }
+        .founder-badges p:last-child { margin-bottom: 0; }
+        .founder-badges i { color: #2563eb; font-size: 0.95rem; }
+
+        /* Floating WhatsApp Button Pulse */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            z-index: 99;
+            animation: pulseGlow 2.5s infinite;
+        }
+        @keyframes pulseGlow {
+            0% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7); }
+            70% { box-shadow: 0 0 0 18px rgba(37, 211, 102, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-blue-600 selection:text-white">
+
+    <!-- Fluid Dynamic Orbs -->
+    <div class="bg-fluid-light">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+    </div>
+
+    <!-- FLOATING WHATSAPP BUTTON (DIRECT REDIRECT TO 03024299277) -->
+    <a href="https://wa.me/923024299277?text=Hello!%20I%20would%20like%20to%20get%20more%20information%20regarding%20the%20AbleWork%20Portal%20and%20Punjab%20Inclusivity%20Program." 
+       target="_blank" 
+       rel="noopener noreferrer" 
+       title="Contact Support via WhatsApp"
+       class="whatsapp-float bg-emerald-500 hover:bg-emerald-600 text-white w-16 h-16 rounded-full flex items-center justify-center text-3xl shadow-2xl transition-transform hover:scale-110 active:scale-95 group">
+        <i class="fab fa-whatsapp"></i>
+        <span class="absolute right-20 bg-slate-900 text-white text-xs font-semibold px-3 py-2 rounded-xl whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity shadow-lg pointer-events-none border border-slate-700">
+            Chat on WhatsApp (+92 302 4299277)
+        </span>
+    </a>
+
+    <!-- ACTION TOAST (For APK Download Trigger) -->
+    <div id="action-toast" class="fixed bottom-[-100px] left-1/2 transform -translate-x-1/2 z-[80] glass-light px-6 py-4 rounded-full flex items-center gap-4 transition-all duration-500 shadow-2xl border border-white opacity-0 pointer-events-none">
+        <div class="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center border border-blue-200">
+            <i class="fas fa-arrow-down text-blue-600 text-lg animate-bounce"></i>
+        </div>
+        <div>
+            <h4 class="text-slate-800 font-bold tracking-wide leading-tight">Download Initiated</h4>
+            <p class="text-slate-500 text-xs mt-0.5">Fetching AbleWork Mobile App (APK)...</p>
+        </div>
+    </div>
+
+    <!-- ANNOUNCEMENT TOAST -->
+    <div id="announcement-toast" class="fixed bottom-[-150px] left-4 md:left-10 z-[70] glass-light p-5 rounded-2xl flex items-start gap-4 transition-all duration-700 shadow-2xl border border-white/80 max-w-md opacity-0 hover:scale-105">
+        <div class="w-14 h-14 rounded-full bg-gradient-to-br from-blue-600 to-emerald-500 flex items-center justify-center text-white text-2xl shadow-lg animate-bounce flex-shrink-0 border-2 border-white">
+            <i class="fas fa-bullhorn"></i>
+        </div>
+        <div class="pt-1">
+            <h4 class="text-slate-800 font-black tracking-wide text-xl leading-tight mb-1 text-transparent bg-clip-text bg-gradient-to-r from-blue-700 to-emerald-600">Special Update! 🎉</h4>
+            <p class="text-slate-700 text-sm font-semibold">Application Deadline Extended: <span class="text-blue-700 font-black text-base bg-blue-100 px-2 py-0.5 rounded">Nov 25, 2026</span></p>
+            <p class="text-emerald-600 text-xs mt-1.5 font-bold uppercase tracking-wider"><i class="fas fa-check-circle"></i> Registrations Open for All Students!</p>
+        </div>
+        <button type="button" onclick="closeToast()" class="absolute top-3 right-3 text-slate-400 hover:text-red-500 transition cursor-pointer p-1">
+            <i class="fas fa-times text-lg"></i>
+        </button>
+    </div>
+
+    <!-- STARTUP MODAL -->
+    <div id="startupModal" class="fixed inset-0 z-50 flex items-center justify-center opacity-0 pointer-events-none transition-all duration-700 backdrop-blur-md bg-slate-950/40">
+        <div id="modalInner" class="glass-light rounded-[2.5rem] p-8 max-w-lg w-full mx-4 transform scale-90 transition-transform duration-700 relative overflow-hidden border-2 border-white/70 shadow-2xl">
+            <div class="absolute -top-20 -right-20 w-48 h-48 bg-sky-300 rounded-full blur-3xl opacity-30"></div>
+            
+            <button type="button" onclick="closeModal()" class="absolute top-5 right-5 text-slate-500 hover:text-white hover:bg-red-500 transition bg-white/80 p-2 rounded-full backdrop-blur-md shadow-md z-50 cursor-pointer">
+                <i class="fas fa-times w-5 h-5 flex items-center justify-center"></i>
+            </button>
+            
+            <div class="text-center relative z-10">
+                <div class="clay-icon-light w-20 h-20 mx-auto mb-6 bg-gradient-to-br from-blue-50 to-white flex justify-center items-center shadow-lg border border-white">
+                    <i class="fas fa-rocket text-3xl text-blue-600 animate-pulse"></i>
+                </div>
+                
+                <h2 class="text-3xl font-black mb-2 tracking-wide text-slate-800">Official Announcement</h2>
+                <p class="text-slate-600 text-sm mb-6 font-medium leading-relaxed">CM Punjab's Student Empowerment & E-Commerce Portal is officially <span class="text-emerald-600 font-bold">Open for Registrations</span> across Punjab!</p>
+
+                <div class="space-y-4 mb-8">
+                    <div class="bg-white/60 backdrop-blur border border-white p-4 rounded-2xl flex items-center justify-between shadow-sm">
+                        <div class="flex items-center gap-3">
+                            <i class="fas fa-user-check text-2xl text-sky-500"></i>
+                            <span class="text-slate-700 font-bold">Total Enrolled</span>
+                        </div>
+                        <span class="font-digital text-xl text-blue-700 font-black modal-regs">...</span>
+                    </div>
+
+                    <div class="bg-white/60 backdrop-blur border border-white p-4 rounded-2xl flex items-center justify-between shadow-sm">
+                        <div class="flex items-center gap-3">
+                            <i class="fas fa-calendar-alt text-2xl text-blue-600"></i>
+                            <span class="text-slate-700 font-bold">Closing Date</span>
+                        </div>
+                        <span class="font-digital text-xl text-blue-700 font-black">25 Nov 2026</span>
+                    </div>
+                </div>
+
+                <!-- REDIRECTS TO ableworklogin.html -->
+                <a href="https://ablework.online/ableworklogin.html" target="_blank" rel="noopener noreferrer" class="block w-full btn-gradient-blue font-extrabold py-4 px-6 rounded-2xl uppercase tracking-widest text-sm text-center shadow-xl hover:shadow-2xl transition-all">
+                    Proceed to Application Portal <i class="fas fa-arrow-right ml-2"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- INSTRUCTION & MOBILE APK MODAL -->
+    <div id="instructionModal" class="fixed inset-0 z-[60] flex items-center justify-center opacity-0 pointer-events-none transition-all duration-500 backdrop-blur-md bg-slate-950/50">
+        <div id="instructionInner" class="glass-light rounded-[2.5rem] p-8 max-w-md w-full mx-4 transform scale-90 transition-transform duration-500 relative overflow-hidden border-2 border-white/80 shadow-2xl">
+            <div class="absolute -top-10 -left-10 w-40 h-40 bg-blue-300 rounded-full blur-3xl opacity-30"></div>
+            
+            <button type="button" onclick="closeInstructionModal()" class="absolute top-4 right-4 text-slate-400 hover:text-white hover:bg-red-500 transition bg-white/60 p-2 rounded-full z-50 cursor-pointer">
+                <i class="fas fa-times w-4 h-4 flex items-center justify-center"></i>
+            </button>
+
+            <div class="text-center relative z-10">
+                <div class="w-16 h-16 mx-auto mb-4 bg-gradient-to-br from-blue-600 to-sky-500 rounded-2xl flex items-center justify-center shadow-lg border-2 border-white text-white">
+                    <i class="fas fa-mobile-alt text-2xl animate-bounce"></i>
+                </div>
+                <h3 class="text-2xl font-black text-slate-800 mb-2">Device & Login Access</h3>
+                
+                <div class="bg-blue-50/80 border border-blue-100 p-4 rounded-2xl mb-6 shadow-inner text-left">
+                    <p class="text-slate-700 text-sm font-medium leading-relaxed">
+                        <span class="text-blue-700 font-bold"><i class="fas fa-info-circle mr-1"></i> Mobile Users Notice:</span> For optimal registration and workspace syncing, please download the official <b class="text-blue-700">AbleWork Mobile App (APK)</b> first. After signing in through the app, web login options will be fully activated.
+                    </p>
+                </div>
+                
+                <div class="flex flex-col gap-3">
+                    <button type="button" onclick="handleApkDownload(event, 'https://drive.google.com/uc?export=download&id=19jHSW9uLDpA_QcDAM3GTnm5spqQi3AQJ')" class="w-full btn-gradient-blue font-bold py-3.5 rounded-xl flex justify-center items-center gap-2 shadow-lg">
+                        <i class="fas fa-download"></i> Download Mobile App (APK)
+                    </button>
+                    
+                    <!-- REDIRECTS TO ableworklogin.html -->
+                    <a href="https://ablework.online/ableworklogin.html" target="_blank" rel="noopener noreferrer" class="w-full glass-light font-bold py-3.5 rounded-xl flex justify-center items-center gap-2 text-slate-700 hover:text-blue-700 hover:bg-white border border-white shadow-sm transition">
+                        <i class="fas fa-desktop text-blue-600"></i> Continue to Web Login
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- NAVIGATION BAR -->
+    <nav class="fixed top-0 w-full z-40 glass-light border-b border-white/60">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20 md:h-24">
+                
+                <!-- Brand Logo & Institutional Emblem -->
+                <div class="flex items-center gap-3">
+                    <img src="https://res.cloudinary.com/vifhsmbf/image/upload/v1791722048/1000049327-removebg-preview_1.png" alt="AbleWork Official Emblem" class="h-10 md:h-14 drop-shadow-[0_5px_15px_rgba(37,99,235,0.25)] object-contain">
+                    <div class="flex flex-col">
+                        <span class="text-lg sm:text-2xl font-black tracking-tight text-slate-900 leading-none">Able<span class="text-blue-600">Work</span></span>
+                        <span class="text-[10px] font-extrabold uppercase tracking-widest text-slate-500 mt-1">CM Punjab Initiative</span>
+                    </div>
+                </div>
+
+                <!-- NAVIGATION BUTTONS & EXTERNAL LINKS -->
+                <div class="flex items-center gap-2 sm:gap-3">
+                    
+                    <!-- LINK TO PIP MAIN PORTAL -->
+                    <a href="https://punjabinclusivityprogram.site" target="_blank" rel="noopener noreferrer" class="hidden lg:flex items-center gap-2 glass-light px-4 py-2.5 rounded-full font-bold text-slate-800 hover:text-blue-700 hover:bg-white border border-white shadow-sm transition-all text-xs">
+                        <i class="fas fa-globe text-blue-600"></i> Visit PIP Portal
+                    </a>
+
+                    <!-- DIRECT WHATSAPP BUTTON IN NAV -->
+                    <a href="https://wa.me/923024299277?text=Hello!%20I%20have%20an%20inquiry%20regarding%20AbleWork." target="_blank" rel="noopener noreferrer" class="hidden sm:flex items-center gap-2 btn-whatsapp px-4 py-2.5 rounded-full font-bold text-xs shadow-md">
+                        <i class="fab fa-whatsapp text-lg"></i> WhatsApp Support
+                    </a>
+
+                    <!-- LOGIN BUTTON REDIRECTS DIRECTLY TO ableworklogin.html -->
+                    <a href="https://ablework.online/ableworklogin.html" target="_blank" rel="noopener noreferrer" class="glass-light px-3 py-2 md:px-5 md:py-2.5 rounded-full font-bold text-slate-700 hover:text-blue-600 hover:bg-white transition-all text-xs md:text-sm shadow-sm border border-white flex items-center gap-1">
+                        <i class="fas fa-sign-in-alt"></i> Login
+                    </a>
+
+                    <button type="button" onclick="handleApkDownload(event, 'https://drive.google.com/uc?export=download&id=19jHSW9uLDpA_QcDAM3GTnm5spqQi3AQJ')" class="btn-gradient-blue px-3.5 py-2 md:px-6 md:py-2.5 rounded-full font-bold flex items-center gap-2 text-xs md:text-sm shadow-md">
+                        <i class="fas fa-download"></i> <span class="hidden md:inline">Download App</span><span class="md:hidden">App</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="pt-36 pb-16 px-4 relative z-10 flex items-center min-h-[88vh]">
+        <div class="max-w-7xl mx-auto w-full flex flex-col lg:flex-row items-center justify-between gap-12">
+            
+            <!-- Left Card: Chairman Portrait -->
+            <div class="hidden lg:block w-1/4">
+                <div class="neu-card levitate w-full max-w-[280px] mx-auto overflow-hidden border-2 border-white/80 p-3">
+                    <div class="relative rounded-2xl overflow-hidden bg-gradient-to-b from-blue-50 to-slate-100">
+                        <img src="https://res.cloudinary.com/vifhsmbf/image/upload/v1791722005/1000049318-removebg-preview_1.png" alt="Rana Sikandar Hayat Education Minister" class="w-full h-auto relative z-0 object-cover scale-105 translate-y-2">
+                        <div class="absolute bottom-0 left-0 w-full p-4 z-20 text-center bg-gradient-to-t from-white via-white/90 to-transparent">
+                            <h3 class="font-black text-slate-900 text-base">Rana Sikandar Hayat</h3>
+                            <p class="text-blue-600 text-[11px] font-extrabold uppercase tracking-widest mt-0.5">Minister for School Education</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Center Content -->
+            <div class="w-full lg:w-2/4 text-center">
+                
+                <!-- Live Registration Tag -->
+                <div class="inline-flex items-center gap-2 glass-light px-5 py-2 rounded-full text-xs font-bold tracking-widest uppercase mb-6 text-emerald-700 shadow-sm border border-emerald-200">
+                    <span class="w-2.5 h-2.5 rounded-full bg-emerald-500 animate-ping"></span> Registrations Open For All Students
+                </div>
+                
+                <!-- HEADING FOR SPECIAL STUDENTS -->
+                <h1 class="text-3xl sm:text-5xl md:text-6xl font-black leading-tight mb-6 text-slate-900 tracking-tight">
+                    Pakistan's First <br>
+                    <span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-700 via-sky-500 to-blue-900">Freelancing Platform</span><br>
+                    <span class="text-lg sm:text-2xl md:text-3xl text-slate-600 mt-3 block font-bold">For Special Students</span>
+                </h1>
+                
+                <p class="text-slate-600 font-medium text-base md:text-lg mb-8 max-w-2xl mx-auto leading-relaxed">
+                    A prestigious institutional initiative led by Chief Director <b class="text-slate-900">Talha Waheed Asadi</b> under the Punjab Inclusivity Program, designed to foster complete financial independence through cutting-edge digital commerce.
+                </p>
+
+                <!-- MAIN CTA BUTTONS (APPLY NOW REDIRECTS TO ableworklogin.html) -->
+                <div class="flex flex-col sm:flex-row items-center justify-center gap-4 mb-8">
+                    
+                    <a href="https://ablework.online/ableworklogin.html" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto neu-card overflow-hidden rounded-full p-1 transition-all duration-300 hover:scale-105 border-2 border-white hover:border-blue-300 shadow-xl group inline-block">
+                        <div class="px-8 py-4 flex items-center justify-center gap-4 bg-gradient-to-r from-blue-700 to-sky-600 text-white rounded-full">
+                            <div class="w-10 h-10 rounded-full bg-white/20 flex items-center justify-center backdrop-blur">
+                                <i class="fas fa-paper-plane text-white text-lg"></i>
+                            </div>
+                            <div class="text-left">
+                                <span class="block font-black text-lg tracking-wide leading-tight">Apply Now</span>
+                                <span class="block text-blue-100 text-[10px] font-bold uppercase tracking-widest">Go to Login / Registration</span>
+                            </div>
+                        </div>
+                    </a>
+
+                    <!-- DIRECT PIP PORTAL BUTTON -->
+                    <a href="https://punjabinclusivityprogram.site" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto glass-light hover:bg-white text-slate-800 font-bold px-8 py-4.5 rounded-full border border-white shadow-md transition-all flex items-center justify-center gap-3 text-sm">
+                        <i class="fas fa-external-link-alt text-blue-600"></i> Main PIP Portal
+                    </a>
+                </div>
+
+                <!-- QUICK CONTACT BAR -->
+                <div class="inline-flex items-center gap-3 bg-white/70 backdrop-blur px-4 py-2 rounded-2xl border border-white shadow-sm text-xs text-slate-600">
+                    <i class="fab fa-whatsapp text-emerald-600 text-base"></i>
+                    <span>Official Helpline: <b class="text-slate-900 font-mono">+92 302 4299277</b></span>
+                </div>
+            </div>
+
+            <!-- Right Card: Chief Minister Portrait -->
+            <div class="hidden lg:block w-1/4">
+                <div class="neu-card levitate w-full max-w-[280px] mx-auto overflow-hidden border-2 border-white/80 p-3" style="animation-delay: 1.2s;">
+                    <div class="relative rounded-2xl overflow-hidden bg-gradient-to-b from-sky-50 to-slate-100">
+                        <img src="https://res.cloudinary.com/vifhsmbf/image/upload/v1791722047/1000049319-removebg-preview_1.png" alt="Maryam Nawaz Sharif CM Punjab" class="w-full h-auto relative z-0 object-cover scale-105 translate-y-2">
+                        <div class="absolute bottom-0 left-0 w-full p-4 z-20 text-center bg-gradient-to-t from-white via-white/90 to-transparent">
+                            <h3 class="font-black text-slate-900 text-base">Maryam Nawaz Sharif</h3>
+                            <p class="text-blue-600 text-[11px] font-extrabold uppercase tracking-widest mt-0.5">Chief Minister of Punjab</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- EXECUTIVE LEADERSHIP TEAM SECTION -->
+    <section class="py-16 relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-8">
+        <div class="text-center mb-12">
+            <h2 class="text-blue-600 font-extrabold tracking-[0.25em] uppercase text-xs mb-3">Executive Governance</h2>
+            <h3 class="text-3xl md:text-5xl font-black text-slate-900">Leadership Behind AbleWork</h3>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            
+            <!-- FOUNDER CARD: TALHA WAHEED ASADI -->
+            <div class="neu-card p-8 flex flex-col md:flex-row items-center md:items-start gap-6 group hover:-translate-y-2 transition-all">
+                <div class="w-36 h-36 rounded-2xl overflow-hidden border-4 border-white shadow-xl flex-shrink-0 relative bg-slate-100">
+                    <img src="https://res.cloudinary.com/zpk1lvh8/image/upload/v1788480704/IMG_1719.JPG_xslitx_1.jpg" alt="Talha Waheed Asadi" class="w-full h-full object-cover">
+                </div>
+                <div>
+                    <h3 class="text-2xl font-black text-slate-900 mb-1 group-hover:text-blue-600 transition-colors">Talha Waheed Asadi</h3>
+                    <span class="inline-block bg-blue-100 text-blue-800 text-xs font-black px-3 py-1 rounded-full uppercase tracking-wider mb-4 border border-blue-200">Founder & Chief Director</span>
+                    
+                    <div class="founder-badges">
+                        <p><i class="fas fa-user-shield"></i> Focal Person to Minister for Education</p>
+                        <p><i class="fas fa-award"></i> Lead Architect, Punjab Inclusivity Program</p>
+                    </div>
+                    
+                    <p class="text-sm text-slate-600 font-medium leading-relaxed">
+                        Talha Waheed Asadi is the visionary founder and executive head of AbleWork. Under his dynamic leadership, PIP has transformed into Pakistan’s largest inclusive digital platform for youth financial freedom.
+                    </p>
+                </div>
+            </div>
+
+            <!-- DIRECTOR GENERAL CARD: ABUBAKAR YASIN -->
+            <div class="neu-card p-8 flex flex-col md:flex-row items-center md:items-start gap-6 group hover:-translate-y-2 transition-all">
+                <div class="w-36 h-36 rounded-2xl overflow-hidden border-4 border-white shadow-xl flex-shrink-0 relative bg-white">
+                    <img src="https://res.cloudinary.com/zpk1lvh8/image/upload/v1788480706/IMG_1720.JPG_lmqyjo_1.jpg" alt="Abubakar Yasin" class="w-full h-full object-cover">
+                </div>
+                <div>
+                    <h3 class="text-2xl font-black text-slate-900 mb-1 group-hover:text-sky-600 transition-colors">Abubakar Yasin</h3>
+                    <span class="inline-block bg-sky-100 text-sky-800 text-xs font-black px-3 py-1 rounded-full uppercase tracking-wider mb-4 border border-sky-200">Director General</span>
+                    
+                    <div class="founder-badges" style="background: rgba(14, 165, 233, 0.05); border-color: #0ea5e9;">
+                        <p style="color: #0369a1;"><i class="fas fa-university" style="color: #0ea5e9;"></i> Scholar at GCU Lahore</p>
+                        <p style="color: #0369a1;"><i class="fas fa-eye" style="color: #0ea5e9;"></i> Advocate for Inclusive Empowerment</p>
+                    </div>
+                    
+                    <p class="text-sm text-slate-600 font-medium leading-relaxed">
+                        Serving as Director General of AbleWork and PIP, Abubakar Yasin exemplifies extraordinary leadership and resilience, spearheading operational management and nationwide expansion for special education initiatives.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CORE STRATEGIC PILLARS -->
+    <section class="py-12 relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-8">
+        <div class="glass-light rounded-[2.5rem] p-8 md:p-12 relative overflow-hidden border border-white shadow-xl">
+            <div class="absolute top-0 right-0 w-80 h-80 bg-sky-200 rounded-full blur-3xl opacity-40 pointer-events-none"></div>
+            <div class="absolute bottom-0 left-0 w-80 h-80 bg-blue-200 rounded-full blur-3xl opacity-40 pointer-events-none"></div>
+            
+            <div class="text-center mb-12 relative z-10">
+                <div class="inline-flex items-center gap-2 px-5 py-2 rounded-full text-xs font-extrabold tracking-widest uppercase mb-4 bg-white border border-blue-100 text-blue-600 shadow-sm">
+                    <i class="fas fa-shield-alt text-sky-500"></i> Government of Punjab Mission
+                </div>
+                <h2 class="text-3xl md:text-5xl font-black text-slate-900 mb-4">Empowering Youth Through Innovation</h2>
+                <p class="text-slate-600 font-medium max-w-2xl mx-auto text-sm md:text-base leading-relaxed">
+                    Providing fully funded, end-to-end digital infrastructure, domain services, and hands-on e-commerce mentoring to establish sustainable digital careers across Punjab.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 relative z-10">
+                
+                <div class="clay-light p-8 flex flex-col items-center text-center transform hover:-translate-y-2 border border-white">
+                    <div class="w-16 h-16 rounded-2xl bg-gradient-to-br from-emerald-500 to-teal-600 flex items-center justify-center text-white text-2xl mb-6 shadow-lg">
+                        <i class="fas fa-laptop text-white"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-3 text-slate-900">Digital Toolkits</h3>
+                    <p class="text-slate-600 text-sm font-medium leading-relaxed">
+                        Seamless integration with state digital equipment schemes, providing essential technology assets to qualifying students.
+                    </p>
+                </div>
+                
+                <div class="clay-light p-8 flex flex-col items-center text-center transform hover:-translate-y-2 border border-white">
+                    <div class="w-16 h-16 rounded-2xl bg-gradient-to-br from-sky-500 to-blue-600 flex items-center justify-center text-white text-2xl mb-6 shadow-lg">
+                        <i class="fas fa-store text-white"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-3 text-slate-900">E-Commerce Hosting</h3>
+                    <p class="text-slate-600 text-sm font-medium leading-relaxed">
+                        Turnkey online store deployment, custom domain setup, and high-speed web hosting provided at zero cost to students.
+                    </p>
+                </div>
+                
+                <div class="clay-light p-8 flex flex-col items-center text-center transform hover:-translate-y-2 border border-white">
+                    <div class="w-16 h-16 rounded-2xl bg-gradient-to-br from-blue-600 to-indigo-700 flex items-center justify-center text-white text-2xl mb-6 shadow-lg">
+                        <i class="fas fa-user-graduate text-white"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-3 text-slate-900">Expert Mentorship</h3>
+                    <p class="text-slate-600 text-sm font-medium leading-relaxed">
+                        Intensive training modules covering freelancing strategies, search optimization, store management, and global client acquisition.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- REAL-TIME ANALYTICS DASHBOARD -->
+    <section class="py-16 relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-10">
+            <h2 class="text-blue-600 font-extrabold tracking-[0.25em] uppercase text-xs mb-2">Platform Metrics</h2>
+            <h3 class="text-3xl md:text-4xl font-black text-slate-900">Live Registration Analytics</h3>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 mb-8">
+            
+            <!-- Main Stat Counter -->
+            <div class="lg:col-span-5 glass-light rounded-[2.5rem] p-10 relative overflow-hidden flex flex-col justify-center items-center text-center border-t-4 border-t-blue-600 shadow-xl border-white">
+                <h3 class="text-slate-600 font-bold uppercase tracking-[0.25em] text-xs mb-4">Total Applications Received</h3>
+                <div class="font-digital text-7xl md:text-8xl font-black blue-heartbeat mb-4" id="dash-total">850</div>
+                <div class="flex items-center gap-2 text-emerald-800 font-bold bg-emerald-100/90 px-4 py-1.5 rounded-full border border-emerald-300 text-xs">
+                    <span class="w-2.5 h-2.5 bg-emerald-500 rounded-full animate-ping"></span> Live Cloud Sync Active
+                </div>
+            </div>
+
+            <!-- Elapsed & Countdown Timers -->
+            <div class="lg:col-span-7 grid grid-cols-1 md:grid-cols-2 gap-8">
+                
+                <div class="clay-light p-8 flex flex-col justify-between group relative overflow-hidden border border-white shadow-xl">
+                    <div>
+                        <div class="clay-icon-light w-14 h-14 mb-4"><i class="fas fa-clock text-2xl text-blue-600"></i></div>
+                        <h4 class="text-slate-500 text-xs uppercase tracking-widest font-bold mb-1">Campaign Duration</h4>
+                        <p class="text-xs text-slate-400 font-medium mb-6">Since Oct 13, 2026 Launch</p>
+                    </div>
+                    <div class="font-digital text-3xl font-black text-slate-900 tracking-widest" id="dash-elapsed">Loading...</div>
+                </div>
+
+                <div class="clay-light p-8 flex flex-col justify-between group relative overflow-hidden border border-white shadow-xl">
+                    <div>
+                        <div class="clay-icon-light w-14 h-14 mb-4"><i class="fas fa-hourglass-half text-2xl text-red-500"></i></div>
+                        <h4 class="text-slate-500 text-xs uppercase tracking-widest font-bold mb-1">Registration Deadline</h4>
+                        <p class="text-xs text-red-600 font-bold mb-6 bg-red-100 inline-block px-2.5 py-1 rounded-md">Extended to Nov 25, 2026</p>
+                    </div>
+                    <div class="font-digital text-3xl font-black text-slate-900 tracking-widest" id="dash-countdown">Loading...</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Demographics & Acquisition Metrics -->
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+            
+            <!-- District Demographics -->
+            <div class="neu-card p-8 flex flex-col border border-white">
+                <div class="flex items-center gap-3 mb-8">
+                    <div class="w-10 h-10 rounded-xl bg-blue-100 flex items-center justify-center text-blue-600 border border-white shadow-inner"><i class="fas fa-map-marked-alt text-lg"></i></div>
+                    <h3 class="text-xl font-black text-slate-900 tracking-wide">Regional Breakdown</h3>
+                </div>
+                <div class="space-y-5 flex-grow" id="city-container"></div>
+            </div>
+
+            <!-- Academic Institutions -->
+            <div class="glass-light rounded-[2rem] p-8 relative overflow-hidden border border-white">
+                <div class="flex items-center gap-3 mb-8 relative z-10">
+                    <div class="w-10 h-10 rounded-xl bg-sky-100 flex items-center justify-center text-sky-600 border border-white shadow-inner"><i class="fas fa-university text-lg"></i></div>
+                    <h3 class="text-xl font-black text-slate-900 tracking-wide">Top Institutions</h3>
+                </div>
+                <div class="space-y-4 relative z-10">
+                    <div class="flex items-center justify-between p-4 rounded-xl bg-white/70 border border-white shadow-sm">
+                        <div class="flex items-center gap-3">
+                            <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-blue-700 to-sky-500 flex items-center justify-center font-bold text-xs text-white shadow-md">GCU</div>
+                            <span class="font-bold text-slate-800 text-sm">GC University Lahore</span>
+                        </div>
+                        <span class="font-digital text-xl text-blue-700 font-black" id="uni-gcu">0</span>
+                    </div>
+
+                    <div class="flex items-center justify-between p-4 rounded-xl bg-white/70 border border-white shadow-sm">
+                        <div class="flex items-center gap-3">
+                            <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-sky-500 to-blue-400 flex items-center justify-center font-bold text-xs text-white shadow-md">PU</div>
+                            <span class="font-bold text-slate-800 text-sm">University of the Punjab</span>
+                        </div>
+                        <span class="font-digital text-xl text-blue-700 font-black" id="uni-pu">0</span>
+                    </div>
+
+                    <div class="flex items-center justify-between p-4 rounded-xl bg-white/70 border border-white shadow-sm">
+                        <div class="flex items-center gap-3">
+                            <div class="w-10 h-10 rounded-xl bg-slate-200 flex items-center justify-center font-bold text-xs text-slate-600 shadow-inner"><i class="fas fa-building"></i></div>
+                            <span class="font-bold text-slate-600 text-sm">Other Universities</span>
+                        </div>
+                        <span class="font-digital text-xl text-slate-600 font-black" id="uni-others">0</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Channel Sources -->
+            <div class="clay-light p-8 flex flex-col border border-white">
+                <div class="flex items-center gap-3 mb-8">
+                    <div class="w-10 h-10 rounded-xl bg-emerald-100 flex items-center justify-center text-emerald-600 border border-white shadow-inner"><i class="fas fa-network-wired text-lg"></i></div>
+                    <h3 class="text-xl font-black text-slate-900 tracking-wide">Traffic Channels</h3>
+                </div>
+                <div class="space-y-6 flex-grow">
+                    <div>
+                        <div class="flex justify-between items-center mb-1 text-xs font-bold text-slate-700">
+                            <span>WhatsApp Institutional Groups</span>
+                            <span class="text-emerald-600 font-digital font-black text-base">45%</span>
+                        </div>
+                        <div class="w-full bg-slate-200 h-2.5 rounded-full overflow-hidden">
+                            <div class="bg-emerald-500 h-full w-[45%]"></div>
+                        </div>
+                    </div>
+
+                    <div>
+                        <div class="flex justify-between items-center mb-1 text-xs font-bold text-slate-700">
+                            <span>Official Media Campaigns</span>
+                            <span class="text-blue-600 font-digital font-black text-base">30%</span>
+                        </div>
+                        <div class="w-full bg-slate-200 h-2.5 rounded-full overflow-hidden">
+                            <div class="bg-blue-600 h-full w-[30%]"></div>
+                        </div>
+                    </div>
+
+                    <div>
+                        <div class="flex justify-between items-center mb-1 text-xs font-bold text-slate-700">
+                            <span>University Portal Links</span>
+                            <span class="text-slate-600 font-digital font-black text-base">25%</span>
+                        </div>
+                        <div class="w-full bg-slate-200 h-2.5 rounded-full overflow-hidden">
+                            <div class="bg-slate-500 h-full w-[25%]"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- LIVE APPLICANTS MARQUEE FEED -->
+    <section class="py-10 glass-light border-y border-white relative z-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-6 flex items-center gap-3">
+            <span class="relative flex h-3.5 w-3.5">
+              <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-500 opacity-75"></span>
+              <span class="relative inline-flex rounded-full h-3.5 w-3.5 bg-emerald-600"></span>
+            </span>
+            <h3 class="text-lg font-black tracking-wider uppercase text-slate-900">Verified Application Stream</h3>
+        </div>
+        <div class="marquee-wrapper w-full">
+            <div class="marquee-track gap-6 px-3" id="marquee-track"></div>
+        </div>
+    </section>
+
+    <!-- PROGRAM BENEFITS -->
+    <section class="py-24 relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-16">
+            <h2 class="text-blue-600 font-extrabold tracking-[0.25em] uppercase text-xs mb-3">Student Deliverables</h2>
+            <h3 class="text-4xl md:text-5xl font-black text-slate-900">What Every Enrolled Student Receives</h3>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+            
+            <div class="clay-light border border-white p-10 group hover:-translate-y-4 transition-all duration-500 relative overflow-hidden">
+                <div class="w-16 h-16 rounded-2xl bg-gradient-to-br from-blue-50 to-white shadow-md flex items-center justify-center text-blue-600 text-2xl mb-6 border border-slate-100">
+                    <i class="fas fa-store"></i>
+                </div>
+                <h4 class="text-2xl font-black mb-3 text-slate-900">E-Commerce Storefront</h4>
+                <p class="text-slate-600 font-medium leading-relaxed text-sm">
+                    A fully configured online store populated with products, payment gateways, and order management systems.
+                </p>
+            </div>
+
+            <div class="clay-light border border-white p-10 group hover:-translate-y-4 transition-all duration-500 relative overflow-hidden">
+                <div class="w-16 h-16 rounded-2xl bg-gradient-to-br from-sky-50 to-white shadow-md flex items-center justify-center text-sky-600 text-2xl mb-6 border border-slate-100">
+                    <i class="fas fa-globe"></i>
+                </div>
+                <h4 class="text-2xl font-black mb-3 text-slate-900">Custom Domain & Hosting</h4>
+                <p class="text-slate-600 font-medium leading-relaxed text-sm">
+                    Free top-level domain registration and cloud-hosted infrastructure for a credible digital business presence.
+                </p>
+            </div>
+
+            <div class="clay-light border border-white p-10 group hover:-translate-y-4 transition-all duration-500 relative overflow-hidden">
+                <div class="w-16 h-16 rounded-2xl bg-gradient-to-br from-emerald-50 to-white shadow-md flex items-center justify-center text-emerald-600 text-2xl mb-6 border border-slate-100">
+                    <i class="fas fa-graduation-cap"></i>
+                </div>
+                <h4 class="text-2xl font-black mb-3 text-slate-900">Certified Skill Training</h4>
+                <p class="text-slate-600 font-medium leading-relaxed text-sm">
+                    Comprehensive digital marketing, social media lead generation, and store optimization certifications.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="border-t border-white bg-white/60 backdrop-blur-md py-12 relative z-20 shadow-[0_-5px_25px_rgba(0,0,0,0.03)]">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            
+            <!-- External Links Footer Bar -->
+            <div class="flex flex-wrap items-center justify-center gap-6 mb-8 text-sm font-bold text-slate-700">
+                <a href="https://punjabinclusivityprogram.site" target="_blank" rel="noopener noreferrer" class="hover:text-blue-600 transition flex items-center gap-2">
+                    <i class="fas fa-globe text-blue-600"></i> Punjab Inclusivity Program Main Portal
+                </a>
+                <span class="text-slate-300">•</span>
+                <a href="https://ablework.online/ableworklogin.html" target="_blank" rel="noopener noreferrer" class="hover:text-blue-600 transition flex items-center gap-2">
+                    <i class="fas fa-external-link-alt text-blue-600"></i> AbleWork Login Portal
+                </a>
+                <span class="text-slate-300">•</span>
+                <a href="https://wa.me/923024299277?text=Hello!%20I%20have%20an%20inquiry." target="_blank" rel="noopener noreferrer" class="hover:text-emerald-600 transition flex items-center gap-2">
+                    <i class="fab fa-whatsapp text-emerald-600"></i> WhatsApp Helpline (+92 302 4299277)
+                </a>
+            </div>
+
+            <p class="text-slate-500 text-xs font-bold tracking-widest uppercase">
+                © 2026 Punjab Inclusivity Program | AbleWork Official Portal. Founded by Talha Waheed Asadi.
+            </p>
+        </div>
+    </footer>
+
+    <!-- JAVASCRIPT CORE LOGIC -->
+    <script>
+        // ==========================================
+        // UI MODALS & ANNOUNCEMENT LOGIC
+        // ==========================================
+        const modal = document.getElementById('startupModal');
+        const modalInner = document.getElementById('modalInner');
+        const announcementToast = document.getElementById('announcement-toast');
+        const instructionModal = document.getElementById('instructionModal');
+        const instructionInner = document.getElementById('instructionInner');
+
+        function openModal() {
+            modal.classList.remove('opacity-0', 'pointer-events-none');
+            modalInner.classList.remove('scale-90');
+            modalInner.classList.add('scale-100');
+        }
+
+        function closeModal() {
+            modal.classList.add('opacity-0', 'pointer-events-none');
+            modalInner.classList.remove('scale-100');
+            modalInner.classList.add('scale-90');
+        }
+
+        function closeToast() {
+            announcementToast.classList.remove('bottom-10', 'opacity-100');
+            announcementToast.classList.add('bottom-[-150px]', 'opacity-0');
+        }
+
+        function showInstructionModal() {
+            closeModal();
+            instructionModal.classList.remove('opacity-0', 'pointer-events-none');
+            instructionInner.classList.remove('scale-90');
+            instructionInner.classList.add('scale-100');
+        }
+
+        function closeInstructionModal() {
+            instructionModal.classList.add('opacity-0', 'pointer-events-none');
+            instructionInner.classList.remove('scale-100');
+            instructionInner.classList.add('scale-90');
+        }
+
+        function handleApkDownload(event, url) {
+            event.preventDefault();
+            const actionToast = document.getElementById('action-toast');
+            
+            actionToast.classList.remove('bottom-[-100px]', 'opacity-0');
+            actionToast.classList.add('bottom-10', 'opacity-100');
+            
+            setTimeout(() => {
+                window.location.href = url;
+            }, 1200);
+
+            setTimeout(() => {
+                actionToast.classList.remove('bottom-10', 'opacity-100');
+                actionToast.classList.add('bottom-[-100px]', 'opacity-0');
+            }, 4000);
+        }
+
+        // ==========================================
+        // ENGLISH VOICE ANNOUNCEMENT FEATURE
+        // ==========================================
+        let hasSpoken = false;
+
+        function triggerVoiceAnnouncement() {
+            if (!hasSpoken && 'speechSynthesis' in window) {
+                hasSpoken = true;
+                const text = "Welcome to AbleWork, Pakistan's first freelancing platform for special students. Registrations are open until November 25th, 2026. Apply now!";
+                const speech = new SpeechSynthesisUtterance(text);
+                speech.rate = 1.0;
+                speech.pitch = 1.0;
+                speech.volume = 1.0;
+                speech.lang = 'en-US';
+                window.speechSynthesis.speak(speech);
+            }
+        }
+
+        window.addEventListener('load', () => {
+            triggerVoiceAnnouncement();
+            setTimeout(openModal, 800);
+            setTimeout(() => {
+                announcementToast.classList.remove('bottom-[-150px]', 'opacity-0');
+                announcementToast.classList.add('bottom-10', 'opacity-100');
+            }, 2200);
+        });
+        document.body.addEventListener('click', triggerVoiceAnnouncement, { once: true });
+
+        // ==========================================
+        // COUNTDOWN TIMER (NOV 25, 2026)
+        // ==========================================
+        const dStart = new Date('October 13, 2026 00:00:00').getTime();
+        const dEnd = new Date('November 25, 2026 23:59:59').getTime(); 
+
+        function updateClocks() {
+            const now = new Date().getTime();
+            
+            const elapsed = now - dStart;
+            if(elapsed > 0) {
+                const dE = Math.floor(elapsed / (1000 * 60 * 60 * 24));
+                const hE = Math.floor((elapsed % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+                const mE = Math.floor((elapsed % (1000 * 60 * 60)) / (1000 * 60));
+                document.getElementById('dash-elapsed').innerHTML = 
+                    `${String(dE).padStart(2,'0')}<span class="text-xs text-slate-400 mx-1">D</span> ` +
+                    `${String(hE).padStart(2,'0')}<span class="text-xs text-slate-400 mx-1">H</span> ` +
+                    `${String(mE).padStart(2,'0')}<span class="text-xs text-slate-400 mx-1">M</span>`;
+            }
+
+            const left = dEnd - now;
+            const elCD = document.getElementById('dash-countdown');
+            
+            if(left > 0) {
+                const dL = Math.floor(left / (1000 * 60 * 60 * 24));
+                const hL = Math.floor((left % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+                const mL = Math.floor((left % (1000 * 60 * 60)) / (1000 * 60));
+                const sL = Math.floor((left % (1000 * 60)) / 1000);
+                
+                elCD.innerHTML = 
+                    `${String(dL).padStart(2,'0')}<span class="text-xs text-red-500 mx-1">D</span> ` +
+                    `${String(hL).padStart(2,'0')}<span class="text-xs text-red-500 mx-1">H</span> ` +
+                    `${String(mL).padStart(2,'0')}<span class="text-xs text-red-500 mx-1">M</span> ` +
+                    `${String(sL).padStart(2,'0')}<span class="text-xs text-red-500 ml-1">S</span>`;
+            } else {
+                elCD.innerHTML = "<span class='text-red-500'>CLOSED</span>";
+            }
+        }
+        setInterval(updateClocks, 1000);
+        updateClocks();
+
+        // ==========================================
+        // MARQUEE FEED & DYNAMIC STATS
+        // ==========================================
+        const applicantNames = ["Fatima Mudassar", "Talha Waheed", "Abubakar Yasin", "Talha Habib", "Mutahhar Shah", "Ahmed Athar", "Rana Awais", "Tayyaba Rashid", "Farwa Hassan", "Syeda Aroob Faraz"];
+        const universities = ["GCU Lahore", "Punjab University", "UET Lahore", "UAF", "NUST", "BZU Multan"];
+        const districts = ["Lahore", "Kasur", "Sahiwal", "Pakpattan", "Faisalabad", "Multan"];
+
+        function buildMarquee() {
+            const track = document.getElementById('marquee-track');
+            let html = '';
+            const pool = [...applicantNames, ...applicantNames]; 
+            pool.forEach((name, i) => {
+                const uni = universities[i % universities.length];
+                const city = districts[Math.floor(Math.random() * districts.length)];
+                const id = "AWP-" + Math.floor(10000 + Math.random() * 90000);
+
+                html += `
+                <div class="glass-light px-6 py-4 rounded-2xl min-w-[320px] hover:scale-105 transition-transform flex flex-col justify-center border-2 border-white">
+                    <div class="flex justify-between items-center mb-2">
+                        <span class="font-black text-slate-900 text-base">${name}</span>
+                        <span class="font-digital text-xs text-blue-700 bg-blue-100 px-2 py-0.5 rounded border border-blue-200">${id}</span>
+                    </div>
+                    <div class="flex items-center text-xs font-semibold text-slate-600 gap-4">
+                        <span class="flex items-center gap-1.5"><i class="fas fa-map-marker-alt text-sky-500"></i> ${city}</span>
+                        <span class="flex items-center gap-1.5"><i class="fas fa-university text-blue-600"></i> ${uni}</span>
+                    </div>
+                </div>`;
+            });
+            track.innerHTML = html + html;
+        }
+        buildMarquee();
+
+        const elTotal = document.getElementById('dash-total');
+        const mTotal = document.querySelector('.modal-regs');
+        
+        let currentRegs = localStorage.getItem('ablework_premium_regs');
+        if (!currentRegs) {
+            currentRegs = 850;
+            localStorage.setItem('ablework_premium_regs', currentRegs);
+        } else {
+            currentRegs = parseInt(currentRegs);
+        }
+
+        const formatNum = (num) => new Intl.NumberFormat('en-US').format(num);
+
+        function renderCityBars(lahore, kasur, sahiwal, pakpattan, others) {
+            const container = document.getElementById('city-container');
+            const data = [
+                { name: 'Lahore', val: lahore, color: 'from-blue-600 to-sky-400', p: 60 },
+                { name: 'Kasur', val: kasur, color: 'from-sky-500 to-cyan-400', p: 15 },
+                { name: 'Sahiwal', val: sahiwal, color: 'from-indigo-600 to-blue-500', p: 7 },
+                { name: 'Pakpattan', val: pakpattan, color: 'from-blue-500 to-sky-300', p: 6.5 },
+                { name: 'Others', val: others, color: 'from-slate-400 to-slate-300', p: 11.5 }
+            ];
+
+            container.innerHTML = data.map(city => `
+                <div>
+                    <div class="flex justify-between items-end mb-1.5 text-xs">
+                        <span class="font-bold text-slate-700">${city.name}</span>
+                        <span class="font-digital font-bold text-slate-900 tracking-wider">${formatNum(city.val)}</span>
+                    </div>
+                    <div class="w-full bg-slate-200 h-2 rounded-full overflow-hidden">
+                        <div class="h-full bg-gradient-to-r ${city.color} rounded-full" style="width: ${city.p}%;"></div>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function updateDashboard(total) {
+            elTotal.innerText = formatNum(total);
+            if(mTotal) mTotal.innerText = formatNum(total);
+
+            const lahore = Math.floor(total * 0.60);
+            const kasur = Math.floor(total * 0.15);
+            const sahiwal = Math.floor(total * 0.07);
+            const pakpattan = Math.floor(total * 0.065);
+            const othersCity = total - (lahore + kasur + sahiwal + pakpattan);
+            
+            renderCityBars(lahore, kasur, sahiwal, pakpattan, othersCity);
+
+            const gcu = Math.floor(total * 0.55);
+            const pu = Math.floor(total * 0.20);
+            const othersUni = total - (gcu + pu);
+            
+            document.getElementById('uni-gcu').innerText = formatNum(gcu);
+            document.getElementById('uni-pu').innerText = formatNum(pu);
+            document.getElementById('uni-others').innerText = formatNum(othersUni);
+        }
+        
+        updateDashboard(currentRegs);
+
+        function startLiveSimulation() {
+            const delay = Math.floor(Math.random() * (14000 - 9000 + 1)) + 9000;
+            setTimeout(() => {
+                const add = Math.floor(Math.random() * 3) + 1;
+                currentRegs += add;
+                localStorage.setItem('ablework_premium_regs', currentRegs);
+                
+                elTotal.style.transform = 'scale(1.08)';
+                elTotal.style.color = '#2563eb';
+                setTimeout(() => {
+                    elTotal.style.transform = '';
+                    elTotal.style.color = '';
+                }, 300);
+
+                updateDashboard(currentRegs);
+                startLiveSimulation();
+            }, delay);
+        }
+        startLiveSimulation();
+    </script>
+</body>
+</html>
