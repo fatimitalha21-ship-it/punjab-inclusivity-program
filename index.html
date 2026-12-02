@@ -437,39 +437,6 @@
     </style>
 </head>
 <body>
-<!-- 3 NEW POPUPS ON LOAD -->
-<!-- 1. Center Large Popup with Countdown (Instant Load) -->
-<div class="modal-overlay-bg" id="centerLoadPopup" style="display: flex;">
-<div class="glass-modal portrait-modal pip-sponsor-popup" style="max-width: 620px; width: min(94vw, 620px); padding: 14px; position: relative;">
-<button aria-label="Close sponsor popup" class="close-btn" onclick="document.getElementById('centerLoadPopup').style.display='none'">×</button>
-<img alt="Punjab Inclusivity Program — Call for Sponsors and Collaborators, 27 November 2026 at Nawaz Sharif Center of Excellence" class="portrait-img" src="pip-call-for-sponsors.jpg" style="display:block; width:100%; max-height:72vh; height:auto; object-fit:contain; border:0; border-radius:12px; margin:0 auto 12px;"/>
-<a class="btn-premium btn-primary-glass" href="https://punjabinclusivityprogram.site/sponsors#contact" rel="noopener noreferrer" style="width:100%; font-size:1.1rem; text-align:center;" target="_blank">Become a Sponsor / Collaborator <i class="fas fa-arrow-right"></i></a>
-</div>
-</div>
-<!-- 2. Left Bottom Popup -->
-<div class="floating-popup left-popup" id="leftLoadPopup" style="display:none;">
-<button class="close-btn" onclick="document.getElementById('leftLoadPopup').style.display='none'" style="top: 5px; right: 10px; font-size: 20px;">×</button>
-<div class="seo-subheading seo-h3" style="font-size: 1.2rem; margin-bottom: 10px; color: var(--primary-navy); padding-right: 20px;">All Pakistan Essay Competition 2026</div>
-<p style="font-size: 0.9rem; margin-bottom: 15px; color: var(--text-gray);">Participate in the All Pakistan Essay Competition and showcase your writing skills to the nation.</p>
-<a class="btn-premium btn-purple-glass" href="https://forms.gle/htwTGN7iwDepDxWz5" style="width: 100%; padding: 10px;" target="_blank">Apply Now <i class="fas fa-pen"></i></a>
-</div>
-<!-- 3. Right Bottom Popup -->
-<div class="floating-popup right-popup" id="rightLoadPopup" style="display:none;">
-<button class="close-btn" onclick="document.getElementById('rightLoadPopup').style.display='none'" style="top: 5px; right: 10px; font-size: 20px;">×</button>
-<div class="seo-subheading seo-h3" style="font-size: 1.3rem; margin-bottom: 15px; color: var(--primary-navy); padding-right: 20px;"><i class="fas fa-store" style="color: var(--primary-orange);"></i> Event &amp; Stall Booking</div>
-<p style="font-size: 0.9rem; margin-bottom: 15px; color: var(--text-gray);">Reserve your spot or register as an audience member for our upcoming events.</p>
-<div style="display: flex; flex-direction: column; gap: 10px;">
-<a class="btn-premium btn-teal-glass" href="https://punjabinclusivityprogram.site/events" style="width: 100%; padding: 10px;" target="_blank">Audience Registration</a>
-<a class="btn-premium btn-primary-glass" href="https://punjabinclusivityprogram.site/stalls" style="width: 100%; padding: 10px;" target="_blank">Stall Registration</a>
-</div>
-</div>
-<!-- MEDIA CABINET POPUP (TEXT ONLY) -->
-<div class="media-cabinet-popup" id="mediaCabinetPopup" style="display:none;">
-<button aria-label="Close" class="close-btn" onclick="document.getElementById('mediaCabinetPopup').style.display='none'" style="top:7px; right:10px; font-size:20px;">×</button>
-<div class="seo-subheading seo-h3"><i class="fas fa-bullhorn" style="color:#0f9b83;"></i> Media Cabinet Applications</div>
-<p>Join the Public Relations &amp; Media Department of the Punjab Inclusivity Program. Explore creative, communication and research roles.</p>
-<a class="media-link" href="mediacabinet.html">Meet the Media Head &amp; Apply <i class="fas fa-arrow-right"></i></a>
-</div>
 <!-- WhatsApp & Instagram Floating Buttons -->
 <a class="whatsapp-float" href="https://whatsapp.com/channel/0029Vb8hFuC0QeaeU76BxM0O" target="_blank">
 <span class="wa-tooltip">Join our WhatsApp Channel</span>
@@ -550,9 +517,6 @@
 </button>
 <button class="btn-premium btn-outline-glass" onclick="openEvalPortal(); return false;">
               Login Portal <i class="fas fa-user-lock"></i>
-</button>
-<button class="btn-premium btn-purple-glass" onclick="openStallsPopup()">
-              Apply for Stalls <i class="fas fa-store"></i>
 </button>
 <a class="btn-premium btn-teal-glass" href="/events">Apply for Event <i class="fas fa-calendar-check"></i></a>
 <button class="btn-premium btn-red-glass" onclick="openWhiteCanePopup(); return false;">
@@ -1224,16 +1188,6 @@
 </div>
 </footer>
 <!-- ================= MODALS ================= -->
-<!-- STALLS POPUP -->
-<div class="modal-overlay-bg" id="stallsModal">
-<div class="glass-modal">
-<button class="close-btn" onclick="closeStallsPopup()">×</button>
-<h2 style="margin-bottom: 15px; color: var(--primary-navy); font-weight: 900; font-size: 2rem;"><i class="fas fa-store" style="color: var(--primary-orange);"></i> Apply for Stalls</h2>
-<img alt="Stalls Poster" src="https://res.cloudinary.com/ybbonwc1/image/upload/v1792596557/WhatsApp_Image_2026-10-21_at_8.28.28_AM.jpg" style="width: 100%; max-width: 450px; border-radius: 15px; margin-bottom: 25px; box-shadow: 0 15px 35px rgba(0,0,0,0.25); border: 3px solid var(--primary-orange);">
-<br>
-<a href="/stalls" style="background: linear-gradient(135deg, var(--primary-orange), #ff4500); color: white; padding: 15px 40px; text-decoration: none; border-radius: 30px; font-weight: bold; font-size: 1.2rem; display: inline-block; box-shadow: 0 10px 25px rgba(230,126,34,0.4); transition: transform 0.3s;">Apply Now <i class="fas fa-arrow-right"></i></a>
-</br></img></div>
-</div>
 <!-- JOIN OUR PROGRAM FORM -->
 <div class="modal-overlay-bg" id="joinModal">
 <div class="form-container">
@@ -1320,18 +1274,8 @@
 <!-- ================= JAVASCRIPT ================= -->
 <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
 <script>
-        // LOAD POPUPS AND COUNTDOWN TRIGGER
-        window.addEventListener('load', function() {
-            // Show popups instantly
-            document.getElementById('centerLoadPopup').style.display = 'flex';
-            document.getElementById('leftLoadPopup').style.display = 'block';
-            document.getElementById('rightLoadPopup').style.display = 'block';
-            document.getElementById('mediaCabinetPopup').style.display = 'block';
-
-            // GCU countdown removed; homepage now promotes the sponsor collaboration call.
-        });
-
-        // SWIPER SLIDERS INITIALIZATION
+        // Promotional auto-popups removed from the homepage.
+// SWIPER SLIDERS INITIALIZATION
         document.addEventListener('DOMContentLoaded', function () {
             const swiperOptions = {
                 loop: true,
@@ -1377,12 +1321,7 @@
 
         function toggleMenu() { document.getElementById('mobileMenu').classList.toggle('active'); }
         function bookNotice() { alert("سسٹم پروگریس میں ہے۔ یہ 10 اگست تک اپڈیٹ ہو جائے گا۔\n(System is in progress. It will be updated by 10th August.)"); }
-
-        // STALLS POPUP LOGIC
-        function openStallsPopup() { document.getElementById('stallsModal').style.display = 'flex'; }
-        function closeStallsPopup() { document.getElementById('stallsModal').style.display = 'none'; }
-
-        // SCROLL ANIMATION OBSERVER
+// SCROLL ANIMATION OBSERVER
         document.addEventListener("DOMContentLoaded", function() {
             const reveals = document.querySelectorAll(".reveal");
             const observer = new IntersectionObserver((entries) => {
