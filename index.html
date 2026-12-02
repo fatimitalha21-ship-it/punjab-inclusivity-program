@@ -326,46 +326,7 @@
         .instagram-float { position: fixed; bottom: 100px; right: 30px; background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%); color: #FFF; border-radius: 50px; width: 60px; height: 60px; display: flex; justify-content: center; align-items: center; font-size: 30px; box-shadow: 0 10px 20px rgba(220, 39, 67, 0.3); z-index: 1000; text-decoration: none; transition: transform 0.3s ease; }
         .instagram-float:hover { transform: scale(1.05); }
 
-        /* POPUPS */
-        .floating-popup {
-            position: fixed;
-            bottom: 20px;
-            z-index: 10004;
-            background: rgba(255, 255, 255, 0.95);
-            backdrop-filter: blur(20px);
-            border: 1px solid var(--glass-border);
-            box-shadow: 0 15px 35px rgba(0,0,0,0.2);
-            border-radius: 16px;
-            padding: 20px;
-            width: 320px;
-            animation: slideUp 0.5s ease forwards;
-        }
-        .left-popup { left: 20px; }
-        .right-popup { right: 20px; }
-        .portrait-img { width: 100%; height: auto; max-height: 400px; object-fit: contain; border-radius: 12px; margin-bottom: 15px; }
-        .countdown-timer { display: flex; gap: 10px; justify-content: center; margin: 15px 0; }
-        .cd-box { background: var(--primary-navy); color: white; padding: 10px; border-radius: 8px; min-width: 60px; font-weight: bold; }
-
-        @media (max-width: 768px) { 
-            .wa-tooltip { display: none; } 
-            .whatsapp-float { bottom: 20px; right: 20px; padding: 12px; } 
-            .whatsapp-icon { width: 35px; height: 35px; } 
-            .instagram-float { bottom: 85px; right: 20px; width: 50px; height: 50px; font-size: 26px;}
-            
-            /* Mobile Popups Adjustments */
-            .floating-popup { width: calc(100% - 40px); left: 20px !important; right: 20px !important; }
-            .left-popup { bottom: 210px; }
-            .right-popup { bottom: 20px; z-index: 10003; }
-        }
-
-
-        /* MEDIA CABINET POPUP */
-        .media-cabinet-popup { position:fixed; top:105px; right:20px; z-index:10004; width:320px; padding:20px; border-radius:18px; background:rgba(255,255,255,.97); border:1px solid var(--glass-border); box-shadow:0 15px 35px rgba(0,0,0,.2); backdrop-filter:blur(18px); animation:slideUp .5s ease forwards; }
-        .media-cabinet-popup h3 { color:var(--primary-navy); font-size:1.18rem; margin:0 24px 9px 0; }
-        .media-cabinet-popup p { color:var(--text-gray); font-size:.9rem; line-height:1.55; margin-bottom:14px; }
-        .media-cabinet-popup .media-link { display:block; text-align:center; text-decoration:none; color:#fff; font-weight:800; padding:11px 15px; border-radius:25px; background:linear-gradient(120deg,#0f766e,#16a085); }
-        .media-cabinet-popup .media-link:hover { transform:translateY(-2px); box-shadow:0 8px 18px rgba(22,160,133,.25); }
-        @media(max-width:768px) { .media-cabinet-popup { top:90px; left:20px; right:20px; width:auto; max-width:420px; margin:auto; } }
+        /* Automatic homepage popup styles removed. */
 
         /* MODALS & POPUPS Overlays */
         .modal-overlay-bg { display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(15, 23, 42, 0.8); backdrop-filter: blur(5px); z-index: 10005; overflow-y: auto; justify-content: center; align-items: center; padding: 10px; }
