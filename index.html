@@ -435,6 +435,23 @@
           .pip-sponsor-popup .portrait-img { max-height: 68vh !important; }
         }
     </style>
+
+    <!-- Disable all homepage promotional popups -->
+    <style id="pip-disable-promotional-popups">
+      .floating-popup,
+      .media-cabinet-popup,
+      .pip-sponsor-popup,
+      [class*="essay-popup"],
+      [class*="cabinet-popup"],
+      [class*="stall-popup"],
+      [id*="essay-popup"],
+      [id*="cabinet-popup"],
+      [id*="stall-popup"] {
+        display: none !important;
+        visibility: hidden !important;
+        pointer-events: none !important;
+      }
+    </style>
 </head>
 <body>
 <!-- WhatsApp & Instagram Floating Buttons -->
